@@ -1,0 +1,22 @@
+<Project>
+
+  <!-- Central package management. This package's one runtime dependency is YamlDotNet
+       (ruleset source format is YAML; .NET has no built-in YAML parser). Everything
+       else here is test/benchmark tooling. Zero platform dependencies by design. -->
+
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Runtime -->
+    <PackageVersion Include="YamlDotNet" Version="18.1.2" />
+
+    <!-- Benchmarks -->
+    <PackageVersion Include="BenchmarkDotNet" Version="0.15.8" />
+
+    <!-- Tests -->
+    <PackageVersion Include="xunit.v3" Version="4.0.4" />
+  </ItemGroup>
+
+</Project>
